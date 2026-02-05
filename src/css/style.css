@@ -1,0 +1,119 @@
+
+
+
+    .order-summary-component {
+      background: #ffffff;
+      width: 350px;
+      border-radius: 20px;
+      overflow: hidden;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    }
+
+    .order-summary-component img.hero {
+      width: 100%;
+      display: block;
+    }
+
+    .text-content {
+      padding: 30px;
+    }
+
+    .text-content h1 {
+      color: #1f2f56;
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    .text-content p {
+      color: #7280a7;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .plan {
+      background: #f5f7ff;
+      margin: 0 30px 25px;
+      padding: 15px;
+      border-radius: 12px;
+
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .plan-icon {
+      width: 48px;
+      height: 48px;
+      background-color: #dfe5ff;
+      border-radius: 50%;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .plan-icon img {
+      width: 24px;
+      height: 24px;
+    }
+
+    .plan-info {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .plan-name {
+      color: #1f2f56;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .plan-price {
+      color: #7280a7;
+      font-size: 14px;
+    }
+
+    .change-plan {
+      margin-left: auto;
+      color: #3829e0;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: underline;
+    }
+
+    .btn-primary {
+      width: calc(100% - 60px);
+      margin: 0 30px 20px;
+      padding: 15px;
+
+      border: none;
+      border-radius: 12px;
+      background: #3829e0;
+      color: #ffffff;
+
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      
+    }
+    .btn-primary:hover {
+      background: #d0d0d8;
+    }
+
+    .btn-secondary {
+      background: none;
+      border: none;
+      margin-bottom: 30px;
+
+      color: #7280a7;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      color: #3829e0;
+    }

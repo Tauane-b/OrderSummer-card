@@ -1,0 +1,67 @@
+@media (max-width: 480px) {
+  body {
+    background-image: url("./images/pattern-background-mobile.svg");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100% 40%;
+    padding: 20px;
+  }
+
+  .order-summary-component {
+    width: 100%;
+    max-width: 330px;
+    border-radius: 18px;
+  }
+
+  .text-content {
+    padding: 25px 20px;
+  }
+
+  .text-content h1 {
+    font-size: 20px;
+  }
+
+  .text-content p {
+    font-size: 14px;
+  }
+
+  .plan {
+    margin: 0 20px 25px;
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .plan-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .plan-icon img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .plan-name {
+    font-size: 14px;
+  }
+
+  .plan-price {
+    font-size: 13px;
+  }
+
+  .change-plan {
+    font-size: 13px;
+  }
+
+  .btn-primary {
+    width: calc(100% - 40px);
+    margin: 0 20px 15px;
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .btn-secondary {
+    margin-bottom: 25px;
+    font-size: 13px;
+  }
+}
